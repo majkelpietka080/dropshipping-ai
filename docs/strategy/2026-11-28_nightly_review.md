@@ -78,3 +78,11 @@ No supplier messages, account registrations, contracts, purchases, app upgrades/
 - Aromaholik B2B: https://aromaholik.pl/oferta-hurtowa
 
 Verification date: 2026-11-28.
+
+
+## Final supplier database snapshot after this report's writes
+- 163 records, 163 distinct exact names (no exact-name duplicates; aliases may remain).
+- 55 records marked single dropshipping.
+- 22 ACTIVE/CONDITIONAL single-dropship candidates: 1 ACTIVE + 21 CONDITIONAL.
+- 18 single-dropship proposals; 15 single-dropship HOLD.
+- KingwayHome is a future bulk supplier and is not included in dropship-ready count. QUBO was reclassified CONDITIONAL / single dropshipping via WaveGo based on platform-published terms, pending exact SKU and Poland profile verification.
